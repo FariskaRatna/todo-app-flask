@@ -22,13 +22,13 @@ cd todo-flask
 ### 2) Create and activate a virtual environment
 - Windows (PowerShell):
 ```powershell
-py -3 -m venv .venv
-.venv\Scripts\Activate
+py -3 -m venv .tod
+.todo\Scripts\Activate
 ```
 - macOS/Linux (bash/zsh):
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+python3 -m venv .todo
+source .todo/bin/activate
 ```
 
 ### 3) Install dependencies
