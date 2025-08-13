@@ -1,0 +1,4 @@
+__pycache__/
+templates/
+todo/
+todo-app.py
